@@ -1,1 +1,0 @@
-# sayrusunu.github.io
