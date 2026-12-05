@@ -3,363 +3,377 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sayrus Joel Ulate Badilla — Soporte técnico de TI</title>
-  <meta name="description" content="Estudiante de Desarrollo Web en el CTP La Carpio, con enfoque en soporte técnico de TI, redes y mantenimiento de equipos.">
-  <meta property="og:title" content="Sayrus Joel Ulate Badilla — Soporte técnico de TI">
-  <meta property="og:description" content="Estudiante de Desarrollo Web en el CTP La Carpio, con enfoque en soporte técnico de TI, redes y mantenimiento de equipos.">
+  <title>Sayrus Joel Ulate Badilla — Desarrollo web y soporte técnico</title>
+  <meta name="description" content="Portafolio de Sayrus Joel Ulate Badilla, estudiante de Desarrollo Web en el CTP La Carpio. Soporte técnico de TI, redes y mantenimiento de equipos. San José, Costa Rica.">
+  <meta property="og:title" content="Sayrus Joel Ulate Badilla — Desarrollo web y soporte técnico">
+  <meta property="og:description" content="Estudiante de Desarrollo Web en el CTP La Carpio, con enfoque en soporte técnico de TI, redes y mantenimiento de equipos. San José, Costa Rica.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0f2942">
-  <style>
-    :root {
-      --ink: #0f2942;
-      --accent: #1e4e79;
-      --text: #1f2937;
-      --muted: #3b4656;
-      --line: #cbd5e1;
-      --bg: #ffffff;
-      --page: #eef1f5;
-      --header-sub: #e6eef6;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
+  <meta name="theme-color" content="#071018">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      if (localStorage.getItem("sayrus-theme") === "light") {
+        document.documentElement.setAttribute("data-theme", "light");
       }
-    }
-
-    body {
-      margin: 0;
-      background: var(--page);
-      color: var(--text);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 1rem;
-      line-height: 1.55;
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    a:hover {
-      color: var(--ink);
-    }
-
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    .skip {
-      position: absolute;
-      left: 0.75rem;
-      top: -3rem;
-      z-index: 10;
-      padding: 0.4rem 0.7rem;
-      background: var(--bg);
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .skip:focus {
-      top: 0.75rem;
-    }
-
-    .wrap {
-      width: min(46rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-    }
-
-    header {
-      background: var(--ink);
-      color: var(--bg);
-      padding: 2.25rem 0 1.5rem;
-    }
-
-    header h1 {
-      margin: 0 0 0.35rem;
-      font-size: clamp(1.65rem, 5vw, 2.05rem);
-      font-weight: 700;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-    }
-
-    .tagline {
-      margin: 0;
-      color: var(--header-sub);
-      font-size: 1.02rem;
-      font-weight: 500;
-    }
-
-    nav {
-      background: var(--bg);
-      border-bottom: 1px solid var(--line);
-    }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.3rem 0.85rem;
-      margin: 0 auto;
-      padding: 0.7rem 0;
-      list-style: none;
-    }
-
-    nav a {
-      text-decoration: none;
-      font-size: 0.92rem;
-      font-weight: 600;
-    }
-
-    nav a:hover,
-    nav a:focus-visible {
-      text-decoration: underline;
-    }
-
-    main {
-      background: var(--bg);
-      padding: 0.5rem 0 3rem;
-    }
-
-    .sheet {
-      background: var(--bg);
-    }
-
-    section {
-      padding: 1.6rem 0 0;
-    }
-
-    section h2 {
-      margin: 0 0 0.85rem;
-      padding-bottom: 0.35rem;
-      border-bottom: 1px solid var(--line);
-      color: var(--ink);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    section p {
-      margin: 0;
-    }
-
-    .skills {
-      margin: 0;
-      padding: 0;
-    }
-
-    .skills div {
-      display: grid;
-      grid-template-columns: 9.2rem 1fr;
-      gap: 0.3rem 0.85rem;
-      padding: 0.65rem 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .skills div:last-child {
-      border-bottom: 0;
-    }
-
-    .skills dt {
-      margin: 0;
-      color: var(--ink);
-      font-weight: 600;
-    }
-
-    .skills dd {
-      margin: 0;
-    }
-
-    .entry {
-      margin: 0 0 0.9rem;
-    }
-
-    .entry:last-child {
-      margin-bottom: 0;
-    }
-
-    .entry .when {
-      margin: 0 0 0.15rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .entry h3 {
-      margin: 0 0 0.25rem;
-      color: var(--ink);
-      font-size: 1.02rem;
-      font-weight: 700;
-      line-height: 1.35;
-    }
-
-    .entry .org {
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    footer {
-      padding: 0 0 2.5rem;
-    }
-
-    @media (max-width: 36rem) {
-      .wrap {
-        width: calc(100% - 1.6rem);
-      }
-
-      header {
-        padding: 1.75rem 0 1.25rem;
-      }
-
-      .skills div {
-        grid-template-columns: 1fr;
-        gap: 0.15rem;
-      }
-    }
-  </style>
+    } catch (err) {}
+  </script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <div class="wrap">
-      <h1>Sayrus Joel Ulate Badilla</h1>
-      <p class="tagline">Soporte técnico de TI · Redes y mantenimiento de equipos</p>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#inicio">Sayrus <span>Ulate</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="sr-only">Abrir menú</span>
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav id="menu-principal" class="nav-panel" aria-label="Secciones">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#certificaciones">Certificaciones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Activar tema claro">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 14.5A7.5 7.5 0 0 1 9.5 4 6.5 6.5 0 1 0 20 14.5z"></path>
+        </svg>
+      </button>
     </div>
   </header>
 
-  <nav aria-label="Secciones">
-    <ul class="wrap">
-      <li><a href="#sobre-mi">Sobre mí</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#experiencia">Experiencia</a></li>
-      <li><a href="#educacion">Educación</a></li>
-      <li><a href="#certificaciones">Certificaciones</a></li>
-      <li><a href="#reconocimientos">Reconocimientos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
-
   <main id="contenido">
-    <div class="wrap sheet">
-      <section id="sobre-mi" aria-labelledby="h-sobre-mi">
-        <h2 id="h-sobre-mi">Sobre mí</h2>
-        <p>Soy estudiante de duodécimo año de Desarrollo Web en el Colegio Técnico Profesional La Carpio. Me interesa el soporte técnico de TI, las redes y la ciberseguridad. En mi pasantía en el departamento de TI de Electro MAZ configuré laptops y PCs, instalé el software que pedía la empresa, ponché e instalé cables Ethernet, configuré routers e hice el inventario de periféricos. Hablo español (nativo) e inglés (intermedio).</p>
-      </section>
+    <section id="inicio" class="hero wrap" aria-labelledby="h-inicio">
+      <div class="hero-copy">
+        <p class="kicker">Portafolio</p>
+        <h1 id="h-inicio">Sayrus Joel Ulate Badilla</h1>
+        <p class="lede">Estudiante técnico en Desarrollo Web · Soporte técnico, redes y mantenimiento de equipos</p>
+        <p class="location">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>
+          San José, Costa Rica
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="cv/Sayrus_Ulate_CV.pdf" download="Sayrus_Ulate_CV.pdf">Descargar CV</a>
+          <a class="btn btn-ghost" href="#contacto">Contactame</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="net" viewBox="0 0 440 420">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+              <stop offset="0%" stop-color="#2ee6c7" stop-opacity="0.28"></stop>
+              <stop offset="100%" stop-color="#2ee6c7" stop-opacity="0"></stop>
+            </radialGradient>
+          </defs>
+          <circle cx="220" cy="200" r="150" fill="url(#glow)"></circle>
+          <g fill="none" stroke="#7ee7ff" stroke-opacity="0.45" stroke-width="1.4">
+            <path d="M78 214 168 108 248 196 332 86"></path>
+            <path d="M168 108 214 292 332 246 248 196"></path>
+            <path d="M78 214 140 318 214 292"></path>
+            <path d="M332 86 360 168 332 246"></path>
+          </g>
+          <g fill="#2ee6c7">
+            <circle class="pulse" cx="78" cy="214" r="7"></circle>
+            <circle class="pulse" cx="168" cy="108" r="6"></circle>
+            <circle class="pulse" cx="248" cy="196" r="8"></circle>
+            <circle class="pulse" cx="332" cy="86" r="5"></circle>
+            <circle class="pulse" cx="332" cy="246" r="7"></circle>
+            <circle class="pulse" cx="214" cy="292" r="6"></circle>
+            <circle class="pulse" cx="140" cy="318" r="5"></circle>
+            <circle class="pulse" cx="360" cy="168" r="4"></circle>
+          </g>
+        </svg>
+        <div class="terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span></div>
+          <div class="terminal-lines"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
 
-      <section id="habilidades" aria-labelledby="h-habilidades">
-        <h2 id="h-habilidades">Habilidades</h2>
-        <dl class="skills">
-          <div>
-            <dt>Redes</dt>
-            <dd>cableado Ethernet (ponchado), Wi-Fi, direccionamiento IP, configuración de routers, fundamentos de redes (CCNA 1), Cisco Packet Tracer</dd>
+    <section id="sobre-mi" class="section" aria-labelledby="h-sobre-mi">
+      <div class="wrap">
+        <p class="kicker reveal">Perfil</p>
+        <h2 id="h-sobre-mi" class="reveal">Sobre mí</h2>
+        <div class="about-grid">
+          <div class="panel reveal">
+            <p>Soy estudiante de duodécimo año de Desarrollo Web en el Colegio Técnico Profesional La Carpio. Me interesa el soporte técnico de TI, las redes y la ciberseguridad.</p>
+            <p>En mi pasantía en el departamento de TI de Electro MAZ configuré laptops y PCs, instalé el software que pedía la empresa, ponché e instalé cables Ethernet, configuré routers e hice el inventario de periféricos.</p>
+            <p>Hablo español (nativo) e inglés (intermedio).</p>
           </div>
-          <div>
-            <dt>Soporte</dt>
-            <dd>instalación y configuración de PCs y laptops, instalación y formateo de Windows y Linux, instalación de software, mantenimiento de equipos, inventario de periféricos y dispositivos, creación de USB booteables (Ventoy), consumibles de impresión</dd>
-          </div>
-          <div>
-            <dt>Virtualización</dt>
-            <dd>VirtualBox</dd>
-          </div>
-          <div>
-            <dt>Desarrollo web</dt>
-            <dd>HTML, CSS, JavaScript, frontend, diseño responsive, PHP, Python</dd>
-          </div>
-          <div>
-            <dt>Bases de datos</dt>
-            <dd>SQL, MySQL, MariaDB, phpMyAdmin, XAMPP (Apache y MySQL, pruebas locales de backend)</dd>
-          </div>
-          <div>
-            <dt>Herramientas</dt>
-            <dd>VS Code, Draw.io, Microsoft Office, Figma, Canva</dd>
-          </div>
-          <div>
-            <dt>IA</dt>
-            <dd>Claude, Grok Bot, Cursor, Copilot</dd>
-          </div>
-          <div>
-            <dt>Otras</dt>
-            <dd>fundamentos de ciberseguridad</dd>
-          </div>
-        </dl>
-      </section>
+          <dl class="panel fact-list reveal">
+            <div>
+              <dt>Formación</dt>
+              <dd>Desarrollo Web, duodécimo año</dd>
+            </div>
+            <div>
+              <dt>Centro</dt>
+              <dd>Colegio Técnico Profesional La Carpio</dd>
+            </div>
+            <div>
+              <dt>Idiomas</dt>
+              <dd>Español (nativo) e inglés (intermedio)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
 
-      <section id="experiencia" aria-labelledby="h-experiencia">
-        <h2 id="h-experiencia">Experiencia</h2>
-        <article class="entry">
-          <p class="when">21 set 2026 – 2 oct 2026</p>
-          <h3>Asistente del departamento de TI (pasantía) · Electro MAZ</h3>
-          <p>Instalé el software que requería la empresa, configuré varias laptops y PCs, di mantenimiento a algunos de los equipos, ponché e instalé cables Ethernet, configuré routers e hice el inventario de periféricos y dispositivos en general.</p>
-        </article>
-      </section>
+    <section id="habilidades" class="section" aria-labelledby="h-habilidades">
+      <div class="wrap">
+        <p class="kicker reveal">Conocimientos</p>
+        <h2 id="h-habilidades" class="reveal">Habilidades</h2>
+        <div class="card-grid">
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg>
+            </div>
+            <h3>Soporte técnico</h3>
+            <ul class="chips">
+              <li>Instalación y configuración de PCs y laptops</li>
+              <li>Instalación y formateo de Windows y Linux</li>
+              <li>Instalación de software</li>
+              <li>Mantenimiento de equipos</li>
+              <li>Inventario de periféricos y dispositivos</li>
+              <li>Creación de USB booteables (Ventoy)</li>
+              <li>Consumibles de impresión</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2"></circle><circle cx="18" cy="7" r="2"></circle><circle cx="18" cy="17" r="2"></circle><path d="M8 12h6M16.2 8.6 8.8 11M16.2 15.4 8.8 13"></path></svg>
+            </div>
+            <h3>Redes</h3>
+            <ul class="chips">
+              <li>Cableado Ethernet (ponchado)</li>
+              <li>Wi-Fi</li>
+              <li>Direccionamiento IP</li>
+              <li>Configuración de routers</li>
+              <li>Fundamentos de redes (CCNA 1)</li>
+              <li>Cisco Packet Tracer</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="12" height="10" rx="1.5"></rect><rect x="8" y="10" width="12" height="10" rx="1.5"></rect></svg>
+            </div>
+            <h3>Virtualización</h3>
+            <ul class="chips">
+              <li>VirtualBox</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"></path></svg>
+            </div>
+            <h3>Desarrollo web</h3>
+            <ul class="chips">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Frontend</li>
+              <li>Diseño responsive</li>
+              <li>PHP</li>
+              <li>Python</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"></ellipse><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path></svg>
+            </div>
+            <h3>Bases de datos</h3>
+            <ul class="chips">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>MariaDB</li>
+              <li>phpMyAdmin</li>
+              <li>XAMPP (Apache y MySQL, pruebas locales de backend)</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14.5 6.5 17.5 9.5 8 19l-4 1 1-4 9.5-9.5z"></path><path d="m13 8 3 3"></path></svg>
+            </div>
+            <h3>Herramientas</h3>
+            <ul class="chips">
+              <li>VS Code</li>
+              <li>Draw.io</li>
+              <li>Microsoft Office</li>
+              <li>Figma</li>
+              <li>Canva</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3.5 13.6 8 18.5 9.2 13.6 10.6 12 15.2 10.4 10.6 5.5 9.2 10.4 8z"></path><path d="M18 14.5 18.7 16.6 21 17.2 18.7 17.9 18 20 17.3 17.9 15 17.2 17.3 16.6z"></path></svg>
+            </div>
+            <h3>IA</h3>
+            <ul class="chips">
+              <li>Claude</li>
+              <li>Grok Bot</li>
+              <li>Cursor</li>
+              <li>Copilot</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.2 2.8 7.4 7 9 4.2-1.6 7-4.8 7-9V6l-7-3z"></path><path d="M9 12l2 2 4-4"></path></svg>
+            </div>
+            <h3>Ciberseguridad</h3>
+            <ul class="chips">
+              <li>Fundamentos de ciberseguridad</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section id="educacion" aria-labelledby="h-educacion">
-        <h2 id="h-educacion">Educación</h2>
-        <article class="entry">
-          <p class="when">2021 – presente</p>
-          <h3>Especialidad en Desarrollo Web (duodécimo año) · Colegio Técnico Profesional La Carpio</h3>
+    <section id="experiencia" class="section" aria-labelledby="h-experiencia">
+      <div class="wrap">
+        <p class="kicker reveal">Pasantía</p>
+        <h2 id="h-experiencia" class="reveal">Experiencia</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <article class="panel">
+              <p class="when"><time datetime="2026-09-21">21 set 2026</time> – <time datetime="2026-10-02">2 oct 2026</time></p>
+              <h3>Asistente del departamento de TI (pasantía)</h3>
+              <p class="org">Electro MAZ</p>
+              <p>Instalé el software que requería la empresa, configuré varias laptops y PCs, di mantenimiento a algunos de los equipos, ponché e instalé cables Ethernet, configuré routers e hice el inventario de periféricos y dispositivos en general.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="educacion" class="section" aria-labelledby="h-educacion">
+      <div class="wrap">
+        <p class="kicker reveal">Formación</p>
+        <h2 id="h-educacion" class="reveal">Educación</h2>
+        <article class="edu-card reveal">
+          <p class="when"><time datetime="2021">2021</time> – presente</p>
+          <h3>Especialidad en Desarrollo Web (duodécimo año)</h3>
+          <p class="org">Colegio Técnico Profesional La Carpio</p>
           <p>Presidente de sección: representación y organización de la sección.</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <section id="certificaciones" aria-labelledby="h-certificaciones">
-        <h2 id="h-certificaciones">Certificaciones</h2>
-        <article class="entry">
-          <p class="when">2026</p>
-          <h3>CCNA 1: Introducción a Redes</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-        <article class="entry">
-          <p class="when">2026</p>
-          <h3>Introducción a la Ciberseguridad</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-        <article class="entry">
-          <p class="when">2026</p>
-          <h3>Python Essentials 1</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-        <article class="entry">
-          <p class="when">2025</p>
-          <h3>IT Essentials</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-        <article class="entry">
-          <p class="when">2025</p>
-          <h3>Conceptos Básicos de Hardware de Computadora</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-        <article class="entry">
-          <p class="when">2025</p>
-          <h3>Introducción al Internet de las Cosas y Transformación Digital</h3>
-          <p class="org">Cisco Networking Academy</p>
-        </article>
-      </section>
+    <section id="certificaciones" class="section" aria-labelledby="h-certificaciones">
+      <div class="wrap">
+        <p class="kicker reveal">Cisco Networking Academy</p>
+        <h2 id="h-certificaciones" class="reveal">Certificaciones</h2>
+        <div class="card-grid">
+          <article class="cert-card reveal">
+            <p class="cert-year">2026</p>
+            <h3>CCNA 1: Introducción a Redes</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <p class="cert-year">2026</p>
+            <h3>Introducción a la Ciberseguridad</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <p class="cert-year">2026</p>
+            <h3>Python Essentials 1</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <p class="cert-year">2025</p>
+            <h3>IT Essentials</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <p class="cert-year">2025</p>
+            <h3>Conceptos Básicos de Hardware de Computadora</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+          <article class="cert-card reveal">
+            <p class="cert-year">2025</p>
+            <h3>Introducción al Internet de las Cosas y Transformación Digital</h3>
+            <p class="issuer">Cisco Networking Academy</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <section id="reconocimientos" aria-labelledby="h-reconocimientos">
-        <h2 id="h-reconocimientos">Reconocimientos</h2>
-        <article class="entry">
+    <section id="reconocimientos" class="section" aria-labelledby="h-reconocimientos">
+      <div class="wrap">
+        <p class="kicker reveal">Reconocimiento</p>
+        <h2 id="h-reconocimientos" class="reveal">Reconocimientos</h2>
+        <article class="award reveal">
           <p class="when">junio 2026</p>
           <h3>Excelencia Académica Nacional 2026</h3>
           <p class="org">Fundación Programa Nacional de Cultura “Leer es Vivir”</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <section id="contacto" aria-labelledby="h-contacto">
-        <h2 id="h-contacto">Contacto</h2>
-        <p><a href="mailto:sayrusulate09@gmail.com">sayrusulate09@gmail.com</a></p>
+    <!--
+      Plantilla para agregar proyectos más adelante. No se muestra.
+      <section id="proyectos" class="section" aria-labelledby="h-proyectos">
+        <div class="wrap">
+          <p class="kicker">Trabajo</p>
+          <h2 id="h-proyectos">Proyectos</h2>
+          <div class="card-grid">
+            <article class="skill-card">
+              <h3>Título del proyecto</h3>
+              <p>Descripción con hechos reales, sin datos inventados.</p>
+              <p><a href="">Enlace</a></p>
+            </article>
+          </div>
+        </div>
       </section>
-    </div>
+    -->
+
+    <section id="contacto" class="section" aria-labelledby="h-contacto">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="kicker reveal">Hablemos</p>
+          <h2 id="h-contacto" class="reveal">Contacto</h2>
+          <p class="reveal">Si querés escribirme sobre soporte técnico, redes o desarrollo web, usá el correo. También podés ver mi perfil de GitHub.</p>
+        </div>
+        <ul class="contact-list reveal">
+          <li>
+            <a href="mailto:sayrusulate09@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+              sayrusulate09@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Sayrusunu" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.2-4-2-6-2m12 4v-3.2a2.8 2.8 0 0 0-.8-2.2c2.6-.3 5.3-1.3 5.3-5.8A4.4 4.4 0 0 0 18.2 6 4.1 4.1 0 0 0 18 3s-1.2-.4-3.8 1.5a13 13 0 0 0-7 0C4.6 2.6 3.4 3 3.4 3a4.1 4.1 0 0 0-.2 3 4.4 4.4 0 0 0-1.2 3c0 4.5 2.7 5.5 5.3 5.8a2.8 2.8 0 0 0-.8 2.2V21"></path></svg>
+              github.com/Sayrusunu
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Sayrus Ulate Badilla</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <style>
+      @media (max-width: 760px) {
+        .nav-toggle { display: none !important; }
+        .nav-panel { display: flex !important; position: static; background: transparent; border: 0; box-shadow: none; padding: 0; }
+      }
+    </style>
+  </noscript>
+  <script src="js/main.js"></script>
 </body>
 </html>
-
